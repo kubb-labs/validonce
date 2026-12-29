@@ -41,7 +41,7 @@
     "validonce": "workspace:^"
   },
   "peerDependencies": {
-    "kubb": ">=5.23.0",
+    "kubb": ">=5.23.0 || ^6.0.0-beta.0",
     "zod": "^4.0.0"
   },
   "devDependencies": {
