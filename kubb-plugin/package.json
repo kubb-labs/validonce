@@ -41,12 +41,12 @@
     "validonce": "workspace:^"
   },
   "peerDependencies": {
-    "kubb": ">=5.23.0 || ^6.0.0-beta.0",
+    "kubb": ">=5.45.3 || ^6.0.0-beta.1",
     "zod": "^4.0.0"
   },
   "devDependencies": {
     "@types/node": "22.20.7",
-    "kubb": "5.45.1",
+    "kubb": "5.45.3",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
     "zod": "4.6.7"
