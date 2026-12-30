@@ -21,7 +21,7 @@ async function run(plugins: Plugin[]) {
     adapter: adapterOas(),
     output: { path: "gen", write: false },
     plugins,
-  }).generate({ lockfile: false, throwOnError: false });
+  }).generate({ throwOnError: false });
   const messages = (severity: string) =>
     diagnostics
       .filter((d) => d.severity === severity)
