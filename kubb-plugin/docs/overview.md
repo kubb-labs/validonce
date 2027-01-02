@@ -26,7 +26,7 @@ import { signupSchema } from './gen/validonce.gen'
 
 ## Setup
 
-- Kubb 5.45.3 or later, or Kubb 6 from `6.0.0-beta.1`.
+- Kubb 5.46.0 or later, or Kubb 6 from `6.0.0-beta.4`.
 - plugin-zod, listed before this plugin.
 - `input` must be a path to a local OpenAPI JSON file. The plugin reads that file to find the rules.
 - The generated file imports `validonce` and `zod` (version 4), so the app needs both.

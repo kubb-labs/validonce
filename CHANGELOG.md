@@ -5,7 +5,7 @@ All notable changes to validonce. Versions follow semantic versioning; before 1.
 ## Unreleased
 
 ### Changed
-- **`validonce/kubb` and `kubb-plugin-validonce` need Kubb 5.45.3 or later, and also run on Kubb 6 from `6.0.0-beta.1`.** The plugin adds `validonce.gen.ts` to the Kubb build instead of writing it afterwards. The file is therefore part of dry runs, `--check` and Kubb's list of written files, and warnings appear in Kubb's own output.
+- **`validonce/kubb` and `kubb-plugin-validonce` need Kubb 5.46.0 or later, and also run on Kubb 6 from `6.0.0-beta.4`.** The plugin adds `validonce.gen.ts` to the Kubb build instead of writing it afterwards. The file is therefore part of dry runs, `--check` and Kubb's list of written files, and warnings appear in Kubb's own output.
 - With plugin-zod's per-schema layout, `validonce.gen.ts` re-exports each schema file instead of `./zod/index`. The exported names are the same.
 
 ### Removed

@@ -3,7 +3,7 @@
 
 import { readFileSync } from "node:fs";
 import { basename, dirname, relative, resolve, sep } from "node:path";
-import { ast, defineExtension, type Plugin } from "kubb/kit";
+import { ast, Diagnostics, defineExtension, type Plugin } from "kubb/kit";
 import { collect, sortKeys } from "./collect";
 import { outputInside } from "./output-path";
 import { type RuleSet, ValidonceFormatError } from "./types";
@@ -187,7 +187,7 @@ export function pluginValidonce(options: PluginValidonceOptions = {}): Plugin {
           outFile,
           ...(options.map ? { map: options.map } : {}),
         });
-        for (const w of warnings) ctx.warn(`validonce: ${w}`);
+        for (const w of warnings) Diagnostics.warn(`validonce: ${w}`);
         return [
           {
             baseName: basename(outFile) as `${string}.${string}`,
